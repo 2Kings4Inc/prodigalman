@@ -30,7 +30,6 @@ AMAZON_RATING = "4.9"  # Amazon customer rating out of 5, per Arvin Nov 19 2026;
 
 NAV = [
     ("", "Home"),
-    ("book/", "Book"),
     ("book-promo/", "Get the Book"),
     ("podcast/", "Podcast"),
     ("socials/", "Socials"),
@@ -715,7 +714,7 @@ def build_book():
   </div>
 </section>
 """ + cta_band(d, "Go deeper", "Read the blog series on identity", "Read the blog", href("blog/", d))
-    page("book/", "Book", "Identity Assignment by Tim Couet is now available on Amazon.", body, hero_img="studio.jpg")
+    page("book/", "Book", "Identity Assignment by Tim Couet is now available on Amazon.", body, active="book-promo/", hero_img="studio.jpg")  # /book/ is not in the menu; highlight Get the Book
 
 
 def build_book_promo():
